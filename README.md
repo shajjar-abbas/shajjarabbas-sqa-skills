@@ -28,7 +28,7 @@ All of them share the same habits:
 ## Install
 
 ```bash
-git clone https://github.com/Fa19-bse-128/shajjarabbas-sqa-skills.git /tmp/sqa-skills
+git clone https://github.com/shajjar-abbas/shajjarabbas-sqa-skills.git /tmp/sqa-skills
 mkdir -p ~/.claude/skills
 cp -R /tmp/sqa-skills/skills/* ~/.claude/skills/
 ```
